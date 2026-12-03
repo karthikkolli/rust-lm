@@ -1,0 +1,6 @@
+[build]
+rustflags = ["-L", "/usr/lib64", "-l", "openblas"]
+
+[env]
+OPENBLAS_LIB = "/usr/lib64"
+OPENBLAS_STATIC = "0"

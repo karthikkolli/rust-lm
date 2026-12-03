@@ -1,0 +1,21 @@
+[package]
+name = "rust-lm-kernels"
+version = "0.1.0"
+edition = "2024"
+authors = ["Karthik Kolli <karthik@karthikkolli.com>"]
+license = "MIT"
+build = "build.rs"
+
+[lib]
+name = "rust_lm_kernels"
+crate-type = ["lib", "staticlib"]
+
+[dependencies]
+cudarc = { version = "0.17", features = ["cuda-12080"] }
+
+[build-dependencies]
+cc = "1.0"
+
+[features]
+default = []
+cutlass = []
